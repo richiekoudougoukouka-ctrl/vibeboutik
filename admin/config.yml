@@ -5,14 +5,13 @@ media_folder: "images"
 public_folder: "/images"
 collections:
     - name: "jouets"
-    label: "🧸 Jouets"
+    label: "Jouets"
     folder: "content/jouets"
     create: true
     slug: "{{slug}}"
     fields:
             - {label: "Nom du jouet", name: "title", widget: "string"}
-            - {label: "Prix", name: "price", widget: "string", hint: "Ex: 8500 FCFA"}
-            - {label: "Age", name: "age", widget: "string", hint: "Ex: 3-6 ans"}
-            - {label: "Catégorie", name: "categorie", widget: "select", options: ["fille", "garcon", "bebe", "educatif"]}
+            - {label: "Prix", name: "price", widget: "string"}
+            - {label: "Age", name: "age", widget: "string"}
             - {label: "Photo", name: "image", widget: "image"}
             - {label: "Description", name: "body", widget: "markdown"}
